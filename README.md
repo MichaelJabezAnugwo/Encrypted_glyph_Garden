@@ -2,15 +2,15 @@
 
 **Aesthetic Encryption Series – Experiment 003**
 
-This project transforms encrypted text into a living field of animated glyphs — abstract, symbolic shapes that pulse, rotate, and shimmer in response to the hidden structure of a message. Each glyph is a visual echo of a character, a fragment of meaning rendered in motion and color.
+This project transforms text into a living field of animated glyphs — abstract, symbolic shapes that pulse, rotate, and shimmer in response to the structure of a message. Each glyph is a visual echo of a character, a fragment of meaning rendered in motion and color.
 
 ---
 
 ## Concept
 
-In cryptography, encryption hides meaning. In art, abstraction reveals it. This sketch bridges both worlds.
+In cryptography, encryption hides meaning. In art, abstraction reveals it. This sketch borrows the *feeling* of that idea — it does not encrypt anything.
 
-Instead of decrypting a message, we **visualize its encrypted structure**. Each character in a string becomes a glyph — a symbolic, animated form — whose shape, color, and behavior are derived from the character’s ASCII value. The result is a **glyph garden**: a calm or chaotic field of encrypted symbols, animated in real time.
+Each character in a string is simply mapped to its ASCII value, and that value drives a glyph — a symbolic, animated form whose shape, color, and behavior are derived from it. The result is a **glyph garden**: a calm or chaotic field of symbols, animated in real time. It is a reversible encoding, not a cipher.
 
 This is not a cipher to be cracked. It’s a **visual language of secrecy** — expressive, non-literal, and deeply personal.
 
@@ -33,7 +33,7 @@ This is not a cipher to be cracked. It’s a **visual language of secrecy** — 
 4. **Animation**:
    - Glyphs rotate continuously
    - Shapes pulse in size using sine wave modulation
-   - The entire field evolves over time, revealing the rhythm of the encrypted input
+   - The entire field evolves over time, revealing the rhythm of the encoded input
 
 ---
 
@@ -47,7 +47,7 @@ This is not a cipher to be cracked. It’s a **visual language of secrecy** — 
 
 ## File Structure
 
-├── glyph_garden.pyde       # Main Processing.py sketch 
+├── glyph.py       # Main Processing.py sketch 
 
 ├── README.md               # Project documentation
 
@@ -59,9 +59,9 @@ This is not a cipher to be cracked. It’s a **visual language of secrecy** — 
 
 1. Install [Processing](https://processing.org/download/)
 2. Launch Processing and switch to **Python mode**
-3. Open `glyph_garden.pyde`
+3. Open `glyph.py`
 4. Run the sketch
-5. Modify the `text_input` variable to visualize your own encrypted message
+5. Modify the `text_input` variable to visualize your own message
 
 ---
 
@@ -89,19 +89,19 @@ https://github.com/user-attachments/assets/71a5d9d0-9b9f-40a1-ad6d-d74e1aab8d82
 
 A **glyph** is more than a shape — it’s a symbol of meaning. In this sketch, each glyph is:
 - A **visual stand-in** for a character
-- A **non-literal expression** of encrypted data
+- A **non-literal expression** of encoded data
 - A **living symbol** that moves, pulses, and rotates with intention
 
-This project treats encryption not as a barrier, but as a **canvas**.
+This project treats encoding not as a barrier, but as a **canvas**.
 
 ---
 
 ## Related Projects
 
-- [Encrypted Color Fields](https://github.com/MichaelJabezAnugwo/aesthetic-encryption-color-fields)  
-  Visualizing encrypted text as abstract color grids
+- [Encrypted Color Fields](https://github.com/MichaelJabezAnugwo/Aesthetic_Encryption_Color_Fields)  
+  Visualizing text as abstract color grids via ASCII mapping
 
-- [Visual Hash Generator (Bar Chart)](https://github.com/MichaelJabezAnugwo/aesthetic-encryption-bar-charts)  
+- [Visual Hash Generator (Bar Chart)](https://github.com/MichaelJabezAnugwo/Aesthetic_Hash_Bar_Chart)  
   SHA-256 hashes rendered as bar charts
 
 ---
@@ -109,7 +109,7 @@ This project treats encryption not as a barrier, but as a **canvas**.
 ## Author
 
 **Michael**  
-Cybersecurity Professional & creative coder  
+Aspiring SOC analyst & creative coder  
 
 
 ---
@@ -123,4 +123,4 @@ MIT License — feel free to remix, expand, or build upon this work.
 ## Final Thought
 
 > “A glyph is not a letter. It is a gesture — a mark of presence.  
-> In this garden, encryption becomes expression.”
+> In this garden, encoding becomes expression.”
